@@ -1,5 +1,7 @@
 Product Outcomes (PO) is designed for small to large organizations to deliver products that WOW users, while achieving business outcomes. PO is an [enterprise-grade](https://github.com/bailejl/Product-Outcomes/wiki/Enterprise-Grade), [cloud-native](https://github.com/bailejl/Product-Outcomes/wiki/Cloud-Native), [mobile app](https://github.com/bailejl/Product-Outcomes/wiki/Mobile-App), [web app](https://github.com/bailejl/Product-Outcomes/wiki/Web-App), and [server-side](https://github.com/bailejl/Product-Outcomes/wiki/Server-Side) that supports executives, product teams, and all layers in between.
 
+PO is based on [blending OKRs, Beyond Budgeting and Quarterly Planning](https://github.com/bailejl/Product-Outcomes/wiki/Blending-OKRs,-Beyond-Budgeting-and-Quarterly-Planning)
+
 ## Why PO?
 
 PO makes organizations highly performant by ensuring hyper-focus, reducing waste, and empowering software product teams to own business and user value for their area. These same benefits apply to the rest of the organization, as PO can support the whole, not just software product development.
