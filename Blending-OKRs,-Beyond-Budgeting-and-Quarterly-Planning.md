@@ -1,4 +1,4 @@
-##1. Connecting Beyond Budgeting with OKRs:
+## 1. Connecting Beyond Budgeting with OKRs:
 
 Beyond Budgeting's Philosophy: Beyond Budgeting challenges the traditional, rigid annual budgeting process, advocating for dynamic resource allocation and continuous planning based on business rhythms and events rather than the calendar year.
 OKRs for Strategic Alignment: OKRs provide a framework for setting clear, ambitious objectives and measurable key results that align with the organization's broader strategic vision.
