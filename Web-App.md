@@ -85,11 +85,6 @@ Architecture & Framework Choices:
     - User analytics (GA4, Mixpanel)
     - Real User Monitoring (RUM)
     - Custom dashboards
-  2. Infrastructure Monitoring
-    - Uptime monitoring
-    - Log aggregation (ELK)
-    - APM tools (New Relic, DataDog)
-    - Alerting systems
 
   Accessibility & SEO:
 
@@ -106,11 +101,3 @@ Architecture & Framework Choices:
     - Sitemap generation
     - Performance metrics
 
-  Example Modern Stack:
-  // Full-stack TypeScript
-  Frontend: Next.js + React + Tailwind
-  Backend: Node.js + Express/Fastify
-  Database: PostgreSQL + Prisma
-  Auth: NextAuth.js
-  Hosting: Vercel/AWS
-  Monitoring: Sentry + Vercel Analytics
