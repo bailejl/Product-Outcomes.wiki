@@ -1,7 +1,7 @@
 Shift in how organizations approach product portfolio management. Instead of relying on traditional methods with rigid, upfront planning, advocate for a more flexible, adaptive approach focused on delivering value and responding to changing market conditions. 
 Here's how product portfolio management aligns:
 1. Focus on Delivering Value to the Customer:
-Emphasizes that product management is about discovering products that are valuable, usable, and feasible. This customer-centric mindset should extend to portfolio management, ensuring that the entire portfolio is aligned around delivering value to the target audience. Lean principles, borrowed from Lean Manufacturing, prioritize identifying and delivering value from the customer's perspective. Mapping the value stream and eliminating waste are crucial to optimizing value delivery within the portfolio. 
+Emphasizes that product management is about discovering products that are valuable, usable, and feasible. This customer-centric mindset should extend to portfolio management, ensuring that the entire portfolio is aligned around delivering value to the target audience.  
 2. Agile and Adaptive Planning:
 Critiques traditional roadmaps with fixed features and dates, advocating for a focus on vision, objectives, and outcomes, [according to Productboard](https://www.productboard.com/blog/a-review-of-inspired-the-product-management-classic-by-marty-cagan/). Product portfolio management, in this context, involves aligning investments with a clear product vision and strategy while remaining flexible enough to adjust based on learnings and market changes.  
 3. Empowered Teams and Decentralized Decision-Making:
