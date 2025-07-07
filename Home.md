@@ -27,9 +27,9 @@ Outcomes are not requirements; they are goals. This requires giving teams owners
 
 ## Features
 
-Features fill the gap between business methodology documentation (OKRs, Beyond Budgeting, Product Management) and comprehensive technical architecture specifications.
+Features fill the gap between business methodology documentation (OKRs, Beyond Budgeting, Product Management) and comprehensive technical architecture specifications. 
 
-- [Organizational Structure](https://github.com/bailejl/Product-Outcomes/wiki/Feature:-Organization-Structure)
+They are identified in the wiki by the prefix `Feature:`.
 
 
 
