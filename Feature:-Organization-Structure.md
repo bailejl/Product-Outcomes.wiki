@@ -21,4 +21,3 @@ Leaders can make changes to the structure beneath them, which then needs to be a
 
 **Dependencies**:
 
-**User Value/Metrics**:
